@@ -7,6 +7,7 @@ After all changes have been committed to `git`, tag the version of code in git:
 # from the `trunk` directory
 TAG=2.1.0
 git tag -a $TAG -m "tagging release version $TAG"
+git push origin $TAG
 ```
 
 ### Push Tag to SVN
