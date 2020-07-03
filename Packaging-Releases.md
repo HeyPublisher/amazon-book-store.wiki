@@ -5,10 +5,13 @@ After all changes have been committed to `git`, tag the version of code in git:
 
 ```bash
 # from the `trunk` directory
+# ensure you're in the `master` git branch
 TAG=2.1.0
 git tag -a $TAG -m "tagging release version $TAG"
-git push origin $TAG
+git push upstream $TAG
 ```
+To make the tag the production version and trigger the Updater, you need to set the tagged version as the "current release"
+
 
 ### Push Tag to SVN
 
